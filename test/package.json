@@ -1,0 +1,6 @@
+{
+    "type": "module",
+    "dependencies": {
+        "@kuldeep-patel/hero": "^1.0.0"
+    }
+}
